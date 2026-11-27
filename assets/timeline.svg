@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="724" viewBox="0 0 960 724" role="img" aria-labelledby="tt td">
+<title id="tt">Career timeline, 2011 to today</title>
+<desc id="td">Alok Kumar Singh: B.Tech ECE 2006-2010; iOS developer roles 2011-2017; Kohl's via GlobalLogic 2017-2018; OYO 2018-2021; Grab 2021-2026; SDE 4 at PRISM on OYO apps since April 2026.</desc>
+<style>
+text{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif}
+.t{fill:#c0caf5;font-size:15px;font-weight:600}
+.s{fill:#7982a9;font-size:12px}
+.d{fill:#7aa2f7;font-size:12px;font-weight:600}
+.h{fill:#c0caf5;font-size:22px;font-weight:700}
+.hs{fill:#565f89;font-size:12px}
+.ax{fill:#565f89;font-size:10px}
+.row{opacity:0;animation:in .6s ease-out forwards}
+.spine{stroke:#3b4261;stroke-width:2;stroke-dasharray:900;stroke-dashoffset:900;animation:grow 2.6s ease-out .2s forwards}
+.bar{transform-box:fill-box;transform-origin:left center;transform:scaleX(0);animation:fill .9s cubic-bezier(.2,.8,.2,1) forwards}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+@keyframes in{from{opacity:0;transform:translateX(-14px)}to{opacity:1;transform:none}}
+@keyframes grow{to{stroke-dashoffset:0}}
+@keyframes fill{to{transform:scaleX(1)}}
+@keyframes pulse{0%{opacity:.7;transform:scale(1)}100%{opacity:0;transform:scale(2.6)}}
+@media (prefers-reduced-motion:reduce){.row,.spine,.bar{animation:none;opacity:1;transform:none;stroke-dashoffset:0}.pulse{animation:none;opacity:0}}
+</style>
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#7dcfff"/></linearGradient><linearGradient id="gn" x1="0" x2="1"><stop offset="0" stop-color="#9ece6a"/><stop offset="1" stop-color="#73daca"/></linearGradient></defs>
+<rect width="960" height="724" rx="12" fill="#1a1b27"/>
+<rect x="0.5" y="0.5" width="959" height="723" rx="12" fill="none" stroke="#3b4261"/>
+<text class="h" x="40" y="44">Career timeline · 2011 → today</text>
+<text class="hs" x="40" y="66">15+ years across iOS, Android, web and backend · as listed on bestlatestapps.com/alok</text>
+<text class="ax" x="668.0" y="82" text-anchor="middle">2006</text>
+<line x1="668.0" x2="668.0" y1="88" y2="676" stroke="#2a2e45" stroke-dasharray="2 4"/>
+<text class="ax" x="729.9" y="82" text-anchor="middle">2011</text>
+<line x1="729.9" x2="729.9" y1="88" y2="676" stroke="#2a2e45" stroke-dasharray="2 4"/>
+<text class="ax" x="791.8" y="82" text-anchor="middle">2016</text>
+<line x1="791.8" x2="791.8" y1="88" y2="676" stroke="#2a2e45" stroke-dasharray="2 4"/>
+<text class="ax" x="853.7" y="82" text-anchor="middle">2021</text>
+<line x1="853.7" x2="853.7" y1="88" y2="676" stroke="#2a2e45" stroke-dasharray="2 4"/>
+<text class="ax" x="915.6" y="82" text-anchor="middle">2026</text>
+<line x1="915.6" x2="915.6" y1="88" y2="676" stroke="#2a2e45" stroke-dasharray="2 4"/>
+<line class="spine" x1="52" x2="52" y1="110" y2="638"/>
+<g class="row" style="animation-delay:0.30s">
+<circle cx="52" cy="110" r="7" fill="#1a1b27" stroke="#bb9af7" stroke-width="3"/>
+<text class="d" x="76" y="115">2006 – 2010</text>
+<text class="t" x="250" y="112">B.Tech, ECE</text>
+<text class="s" x="250" y="132">SCITM, Semiliguda · BPUT, Odisha</text>
+<rect x="668" y="104" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:0.50s" x="668.0" y="104" width="49.5" height="12" rx="6" fill="#bb9af7"/>
+</g>
+<g class="row" style="animation-delay:0.68s">
+<circle cx="52" cy="176" r="7" fill="#1a1b27" stroke="#7aa2f7" stroke-width="3"/>
+<text class="d" x="76" y="181">Apr 2011 – Mar 2013</text>
+<text class="t" x="250" y="178">iOS Developer</text>
+<text class="s" x="250" y="198">Software services company · native iOS in Objective-C</text>
+<rect x="668" y="170" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:0.88s" x="733.0" y="170" width="24.8" height="12" rx="6" fill="url(#g)"/>
+</g>
+<g class="row" style="animation-delay:1.06s">
+<circle cx="52" cy="242" r="7" fill="#1a1b27" stroke="#7aa2f7" stroke-width="3"/>
+<text class="d" x="76" y="247">Mar 2013 – Feb 2014</text>
+<text class="t" x="250" y="244">Sr. iOS Developer</text>
+<text class="s" x="250" y="264">IT services firm · Jaipur · API &amp; service integrations</text>
+<rect x="668" y="236" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:1.26s" x="757.8" y="236" width="11.1" height="12" rx="6" fill="url(#g)"/>
+</g>
+<g class="row" style="animation-delay:1.44s">
+<circle cx="52" cy="308" r="7" fill="#1a1b27" stroke="#7aa2f7" stroke-width="3"/>
+<text class="d" x="76" y="313">Feb 2014 – Jan 2016</text>
+<text class="t" x="250" y="310">Sr. iOS Developer</text>
+<text class="s" x="250" y="330">App development agency · Noida · multiple iOS apps</text>
+<rect x="668" y="302" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:1.64s" x="768.9" y="302" width="24.1" height="12" rx="6" fill="url(#g)"/>
+</g>
+<g class="row" style="animation-delay:1.82s">
+<circle cx="52" cy="374" r="7" fill="#1a1b27" stroke="#7aa2f7" stroke-width="3"/>
+<text class="d" x="76" y="379">Feb 2016 – Sep 2017</text>
+<text class="t" x="250" y="376">Sr. iOS Developer Lead</text>
+<text class="s" x="250" y="396">Software product company · Gurugram · led iOS</text>
+<rect x="668" y="368" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:2.02s" x="793.0" y="368" width="20.4" height="12" rx="6" fill="url(#g)"/>
+</g>
+<g class="row" style="animation-delay:2.20s">
+<circle cx="52" cy="440" r="7" fill="#1a1b27" stroke="#7aa2f7" stroke-width="3"/>
+<text class="d" x="76" y="445">Oct 2017 – Oct 2018</text>
+<text class="t" x="250" y="442">Associate Consultant</text>
+<text class="s" x="250" y="462">Kohl's via GlobalLogic · Noida · standalone iOS lead</text>
+<rect x="668" y="434" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:2.40s" x="813.5" y="434" width="13.0" height="12" rx="6" fill="url(#g)"/>
+</g>
+<g class="row" style="animation-delay:2.58s">
+<circle cx="52" cy="506" r="7" fill="#1a1b27" stroke="#7aa2f7" stroke-width="3"/>
+<text class="d" x="76" y="511">Nov 2018 – Jan 2021</text>
+<text class="t" x="250" y="508">SDE 2 → SDE 3 · iOS &amp; Backend</text>
+<text class="s" x="250" y="528">OYO · rating 3.7 → 4.7 · coverage 4% → 32%</text>
+<rect x="668" y="500" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:2.78s" x="826.5" y="500" width="27.9" height="12" rx="6" fill="url(#g)"/>
+</g>
+<g class="row" style="animation-delay:2.96s">
+<circle cx="52" cy="572" r="7" fill="#1a1b27" stroke="#7aa2f7" stroke-width="3"/>
+<text class="d" x="76" y="577">Jan 2021 – Mar 2026</text>
+<text class="t" x="250" y="574">Senior Software Engineer</text>
+<text class="s" x="250" y="594">Grab · Patent Champion · CI/CD +40%</text>
+<rect x="668" y="566" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:3.16s" x="854.3" y="566" width="63.8" height="12" rx="6" fill="url(#g)"/>
+</g>
+<g class="row" style="animation-delay:3.34s">
+<circle cx="52" cy="638" r="7" fill="#1a1b27" stroke="#9ece6a" stroke-width="3"/>
+<circle class="pulse" cx="52" cy="638" r="7" fill="#9ece6a"/>
+<text class="d" x="76" y="643">Apr 2026 – Present</text>
+<text class="t" x="250" y="640">SDE 4</text>
+<text class="s" x="250" y="660">PRISM · OYO consumer iOS &amp; Android apps</text>
+<rect x="668" y="632" width="260" height="12" rx="6" fill="#24283b"/>
+<rect class="bar" style="animation-delay:3.54s" x="918.7" y="632" width="8.7" height="12" rx="6" fill="url(#gn)"/>
+</g>
+<text class="hs" x="928" y="710" text-anchor="end">Bars show each role on a 2006 – 2027 scale</text>
+</svg>
